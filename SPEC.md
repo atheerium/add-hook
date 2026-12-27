@@ -89,4 +89,11 @@ If `add-provider` lands an audience first, cross-link the two from their READMEs
 
 ## Status (update after each working session)
 
-- v0.1: not started
+- v0.1: done (2026-12-27)
+  - Adapters: Claude Code (`~/.claude/settings.json`) and OpenCode (generated V2 plugin at `~/.config/opencode/plugins/add-hook.ts`) verified against fixture homes; Codex, Gemini CLI, pi, dsh listed as planned in README matrix.
+  - Recipes: `notify`, `guard`, `format`, `log` (with `--file`), `custom`; all support `--dry-run`, `--home`, `--agent`, `--json`, plus `list`, `status`, `remove`.
+  - Safety: all writes under ctx.home, backups at `<file>.add-hook.bak`, state file at `<home>/.add-hook/state.json`, idempotent installs, remove restores fixture homes.
+  - Research: `docs/HOOKS.md`; guard payload fixtures in `test/fixtures/payloads` with tested/untested notes.
+  - Tests: `node --test` 33 passing (fixture homes per agent, idempotency, restore, dry-run, guard allow/block, custom, log/notify/format scripts); gate green (`typecheck`, `test`, `build`).
+  - Unverified: live Claude Code and live OpenCode sessions (fixture + generated-plugin level only), OpenCode V2 throw-to-block behavior, Codex/Gemini fixtures inside live agents, macOS/Windows notify paths.
+  - Committed locally on `main`; no push, no publish, no repo creation.
