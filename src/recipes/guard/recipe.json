@@ -1,0 +1,7 @@
+{
+  "name": "guard",
+  "description": "Block dangerous tool calls (rm -rf /, force push, .env writes)",
+  "events": {
+    "tool.before": ["{node} {script:guard.mjs}"]
+  }
+}

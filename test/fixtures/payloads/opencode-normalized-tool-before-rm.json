@@ -1,0 +1,9 @@
+{
+  "agent": "opencode",
+  "recipe": "guard",
+  "event": "tool.before",
+  "session_id": "ses_1",
+  "tool_name": "bash",
+  "tool_input": { "command": "rm -rf /" },
+  "hook_event_name": "tool.before"
+}

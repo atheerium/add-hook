@@ -1,0 +1,8 @@
+{
+  "name": "notify",
+  "description": "Desktop notification when the agent finishes or needs input",
+  "events": {
+    "session.stop": ["{node} {script:notify.mjs}"],
+    "notification": ["{node} {script:notify.mjs}"]
+  }
+}

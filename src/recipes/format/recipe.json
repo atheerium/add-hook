@@ -1,0 +1,7 @@
+{
+  "name": "format",
+  "description": "Format the file the agent just edited (prettier/dprint if present)",
+  "events": {
+    "tool.after": ["{node} {script:format.mjs}"]
+  }
+}

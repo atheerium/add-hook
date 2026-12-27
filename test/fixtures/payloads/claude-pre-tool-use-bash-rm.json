@@ -1,0 +1,8 @@
+{
+  "session_id": "s1",
+  "transcript_path": "/home/me/.claude/projects/repo/s1.jsonl",
+  "cwd": "/repo",
+  "hook_event_name": "PreToolUse",
+  "tool_name": "Bash",
+  "tool_input": { "command": "rm -rf /" }
+}

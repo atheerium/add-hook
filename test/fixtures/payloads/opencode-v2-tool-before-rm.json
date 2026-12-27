@@ -1,0 +1,4 @@
+{
+  "tool": "bash",
+  "input": { "command": "rm -rf /" }
+}

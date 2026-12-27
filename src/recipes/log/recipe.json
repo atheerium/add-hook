@@ -1,0 +1,8 @@
+{
+  "name": "log",
+  "description": "Append tool calls to a jsonl log",
+  "events": {
+    "tool.before": ["{node} {script:log.mjs} --file {logFile}"],
+    "tool.after": ["{node} {script:log.mjs} --file {logFile}"]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "session_id": "gemini-session-1",
+  "transcript_path": "/home/me/.gemini/tmp/session.json",
+  "cwd": "/repo",
+  "hook_event_name": "BeforeTool",
+  "timestamp": "2026-12-27T11:00:00.000Z",
+  "tool_name": "write_file",
+  "tool_input": { "file_path": "/repo/.env", "content": "TOKEN=secret" }
+}
