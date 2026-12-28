@@ -6,6 +6,8 @@ import { root, runCli, tempHome, treeOf } from "./helpers.mjs";
 import { claudeSettingsPath } from "../dist/adapters/claude.js";
 import { opencodeManifestPath, opencodePluginPath } from "../dist/adapters/opencode.js";
 
+const pkg = JSON.parse(readFileSync(new URL("../package.json", import.meta.url), "utf8"));
+
 function bothAgentsHome() {
   const home = tempHome();
   cpSync(join(root, "test", "fixtures", "homes", "claude", ".claude"), join(home, ".claude"), { recursive: true });
@@ -189,5 +191,5 @@ test("cli: human list/status/help/version render", (t) => {
   assert.match(runCli(["list", "--home", home]).stdout, /guard/);
   assert.match(runCli(["status", "--home", home]).stdout, /claude/);
   assert.match(runCli(["--help"]).stdout, /Usage:/);
-  assert.match(runCli(["--version"]).stdout, /^0\.1\.0/);
+  assert.match(runCli(["--version"]).stdout, new RegExp(`^${pkg.version.replace(/\./g, "\\.")}`));
 });

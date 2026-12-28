@@ -1,6 +1,6 @@
 {
   "name": "add-hook",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Install a hook (notify, guard, format, log) into every coding agent on your machine with one command.",
   "type": "module",
   "bin": {
@@ -33,7 +33,7 @@
     "type": "git",
     "url": "git+https://github.com/atheerium/add-hook.git"
   },
-  "homepage": "https://github.com/atheerium/add-hook#readme",
+  "homepage": "https://atheerium.com",
   "bugs": {
     "url": "https://github.com/atheerium/add-hook/issues"
   }

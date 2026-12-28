@@ -1,5 +1,7 @@
 # add-hook
 
+Part of the [Atheerium](https://atheerium.com) toolkit.
+
 Install a hook (notify, guard, format, log) into every coding agent on your machine: one command, the same behaviour everywhere.
 
 ```sh
